@@ -1,6 +1,6 @@
 # Change Log
 
-## 0.2.1 (unreleased)
+## 2026-12-01 update to 0.2.1
 
 ### A wider definition of a free scale
 
